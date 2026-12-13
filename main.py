@@ -9,7 +9,7 @@ is not writable. Standard library only.
 import os
 import sys
 
-LINE = "My AI coworker has infinite enthusiasm — it replied 'Great question!' to my sneeze."
+LINE = "My AI coworker replied 'Great question!' to my sneeze."
 
 
 def validate(line: str) -> str:
