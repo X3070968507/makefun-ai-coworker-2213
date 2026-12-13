@@ -35,6 +35,11 @@ def test_entry() -> None:
         line = lines[0]
         assert "\n" not in line and "\r" not in line
         assert 1 <= len(line) <= 120, f"line length {len(line)} out of 1-120"
+        assert line == line.strip(), "line must not have leading/trailing spaces"
+        assert raw.endswith(b"\n") and not raw.endswith(b"\n\n"), (
+            "file must end with exactly one newline"
+        )
+        assert raw.count(b"\n") == 1, "file must contain exactly one newline"
         print(f"OK: {path}: {len(line)} chars: {line}")
 
 
